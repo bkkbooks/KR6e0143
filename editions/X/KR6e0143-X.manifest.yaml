@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6e0143_000-X.yaml, hash: 'sha256:4ead4c2fe95b8a40a6827a0b298be950fc1049b22a84c40b79f3d2f6f63db477'}
+  - {seq: 0, filename: KR6e0143_000-X.yaml, hash: 'sha256:54196a7d05d7b5753e6d4ff7c94178764934d62042fb6b197294ceb79ceeafe2'}
   - {seq: 1, filename: KR6e0143_001-X.yaml, hash: 'sha256:3666e6182bce7f4699046d32de9c61bf7db886127d42b97440a41f39024699ed'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6e0143_000-X.markers.yaml, hash: 'sha256:e0da61568439785fc531fdbfc73bd31769a4974af28b32f022738e2c8772a04f'}
+  - {seq: 0, role: markers, filename: assets/KR6e0143_000-X.markers.yaml, hash: 'sha256:f043ff0cf38d3c13b8fbb568b3524b6b7229b31c7b4cb23e3b05204afa9b1d8a'}
   - {seq: 1, role: markers, filename: assets/KR6e0143_001-X.markers.yaml, hash: 'sha256:e0e3f77e7467cef54417b53271bf094967618dfcda1a89866b50339d929b5c2c'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6e0143_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1025-A 五教儀開蒙敘
@@ -55,4 +55,4 @@ table_of_contents:
   label: 賢首五教儀開蒙
   type: mulu
   level: 1
-hash: sha256:1eb444a354841d9e27dbfe90f81abd9bdc5b6f02f673772b5d37ee1c66eae0bc
+hash: sha256:bf83a1d6bd4b97f3c6e5a0aab10222710fa972599cdaec8fb615b8e7851c2438
